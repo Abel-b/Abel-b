@@ -11,7 +11,7 @@
 
 <!-- DYNAMIC TYPING LINE -->
 <a href="https://github.com/Abel-b">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&height=40&lines=Building+products+from+idea+to+production;React+%2B+TypeScript+Developer;Realtime+Systems+%2B+WebSocket+Architectures;AI-Assisted+Engineering+%2B+Agent+Orchestration;Full-Stack+Product+Development;Software+Engineer+based+in+Germany" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&height=40&lines=Building+products+from+idea+to+production;React+%2B+TypeScript+Developer;Realtime+Systems+%2B+WebSocket+Architectures;Full-Stack+Product+Development;Scalable+APIs+%2B+System+Design;Software+Engineer+based+in+Germany" alt="Typing Animation" />
 </a>
 
 <br/>
@@ -55,7 +55,7 @@
 <a id="about"></a>
 ## 👨‍💻 About Me
 
-I am a **Software Engineer** and **Product Builder** based in **Germany**. My engineering work centers around taking concepts from first principles into robust, deployed products—combining modern frontend architecture, resilient backend APIs, realtime event loops, and modern AI-assisted workflows.
+I am a **Software Engineer** and **Product Builder** based in **Germany**. My engineering work centers around taking concepts from first principles into robust, deployed products—combining modern frontend architecture, resilient backend APIs, realtime event loops, and product-focused engineering.
 
 I focus on building software that is technically rigorous, intuitive to use, and immediately valuable. Whether architecting low-latency synchronization channels with WebSockets, designing full-stack TypeScript services, or orchestrating multi-agent LLM systems, I believe the best engineering is measured by product utility and maintainable simplicity.
 
@@ -247,9 +247,9 @@ Curated technologies and architectural capabilities applied across production sy
     </td>
   </tr>
   <tr>
-    <td width="22%" align="right"><strong>AI &amp; Tooling</strong></td>
+    <td width="22%" align="right"><strong>Architecture &amp; Tools</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/AI--Assisted_Development-8B5CF6?style=flat-square&logo=openai&logoColor=white" alt="AI-Assisted Dev" />
+      <img src="https://img.shields.io/badge/System_Architecture-8B5CF6?style=flat-square" alt="System Architecture" />
       <img src="https://img.shields.io/badge/Multi--Agent_Systems-06B6D4?style=flat-square" alt="Agent Systems" />
       <img src="https://img.shields.io/badge/LLM_Tooling-475569?style=flat-square" alt="LLM Tooling" />
     </td>
@@ -349,7 +349,7 @@ I am always interested in discussing technical challenges, innovative products, 
 
 * 💼 **Full-time Engineering Roles** &bull; Frontend, Full-Stack, and Product Engineering
 * 🚀 **Early-Stage Products** &bull; Translating startup ideas into production architectures
-* 🤖 **AI-Assisted Systems** &bull; Practical agent workflows, LLM integration, and real-time tooling
+* 🤖 **Intelligent &amp; Realtime Systems** &bull; Distributed workflows, agent architectures, and real-time tooling
 * 🌐 **Open Source &amp; Collaborations** &bull; Realtime protocols, developer tools, and community engines
 
 <br/>

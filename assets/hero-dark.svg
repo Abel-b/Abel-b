@@ -89,7 +89,7 @@
   <!-- Specialization Badge -->
   <g transform="translate(240, 38)">
     <rect width="216" height="26" rx="13" fill="#0c192c" stroke="#0369a1" stroke-opacity="0.4" stroke-width="1" />
-    <text x="14" y="17" class="role-badge-text">AI-ASSISTED PRODUCT ENG</text>
+    <text x="14" y="17" class="role-badge-text">FULL-STACK PRODUCT ENG</text>
   </g>
 
   <!-- Name -->

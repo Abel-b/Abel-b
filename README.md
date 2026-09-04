@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;
-<a href="mailto:abelberhane011@gmail.com">
+<a href="mailto:abel@abelbwm.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
@@ -364,8 +364,8 @@ I am always interested in discussing technical challenges, innovative products, 
   <img src="https://img.shields.io/badge/Portfolio-Visit%20abelbwm.com-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;&nbsp;
-<a href="mailto:abelberhane011@gmail.com">
-  <img src="https://img.shields.io/badge/Email-abelberhane011@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="mailto:abel@abelbwm.com">
+  <img src="https://img.shields.io/badge/Email-abel@abelbwm.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>

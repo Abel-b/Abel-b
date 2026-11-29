@@ -1,8 +1,8 @@
-# Frontend & full-stack engineering
+# Software Engineer
 
 **[View résumé](https://abelbwm.com/resume)** · [Portfolio](https://abelbwm.com/) · [LinkedIn](https://www.linkedin.com/in/abel-w-berhane) · [Email](mailto:abel@abelbwm.com)
 
-I’m a software engineer at **TeamViewer**, based in Bremen, Germany, with **3+ years of professional experience**. I build production web interfaces and the services behind them using React, TypeScript, and Node.js.
+I’m based in Bremen, Germany, and have **4+ years of professional experience**. At **TeamViewer**, I build production web interfaces and the services behind them using React, TypeScript, and Node.js.
 
 ## Experience
 

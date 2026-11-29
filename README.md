@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.webp">
-  <img src="./assets/profile-hero-light.webp" alt="Abel Berhane (@Abel-b), software engineer focused on frontend and full-stack development" width="900">
-</picture>
+# Frontend & full-stack engineering
 
 **[View résumé](https://abelbwm.com/resume)** · [Portfolio](https://abelbwm.com/) · [LinkedIn](https://www.linkedin.com/in/abel-w-berhane) · [Email](mailto:abel@abelbwm.com)
 

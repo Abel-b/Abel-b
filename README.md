@@ -6,9 +6,21 @@ I’m based in Bremen, Germany, and have **4+ years of professional experience**
 
 ## Experience
 
-**TeamViewer · Software Engineer** · Mar 2024–present<br>Maintain production SaaS services and improve customer-facing workflows, with a focus on accessibility and maintainable frontend architecture.
+### TeamViewer · Software Engineer
 
-**Huawei · Software Developer** · Sep 2022–Sep 2023<br>Refactored a web-based audio tuning tool across a React and TypeScript frontend, a Node.js service, and a C++ parser. Defined interfaces and wrote system tests to validate the integration.
+Mar 2024–present
+
+- Build and maintain customer-facing features for the enterprise portal and the production web services that support it.
+- Design frontend architecture for new web projects and improve the accessibility and usability of existing workflows.
+- Investigate issues across frontend and service boundaries, fix defects, and support stable releases.
+
+### Huawei · Software Developer
+
+Sep 2022–Sep 2023
+
+- Refactored a web-based audio tuning tool spanning a React and TypeScript frontend, a Node.js service, and a C++ parser.
+- Defined interfaces between components written in different languages so they could be extended and tested independently.
+- Wrote test specifications, ran system tests, and documented the results to validate the integration before release.
 
 **Education** · BSc Computer Science, Constructor University
 
